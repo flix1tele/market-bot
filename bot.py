@@ -6342,7 +6342,7 @@ Last Login: {user['last_login'] or 'Never'}
             
             if not user:
                 # Send registration link
-                webapp_url = f"http://{WEB_HOST}:{WEB_PORT}/?tg_id={telegram_id}"
+                webapp_url = f"https://market-bot-production-f121.up.railway.app/?tg_id={telegram_id}"
                 markup = tb_types.InlineKeyboardMarkup()
                 markup.add(tb_types.InlineKeyboardButton(
                     "Open Store",
@@ -6362,7 +6362,7 @@ Last Login: {user['last_login'] or 'Never'}
     def show_main_menu(chat_id, user):
         """Show main menu keyboard"""
         store_name = db.get_setting('store_name', 'LUXEMART PRO')
-        webapp_url = f"http://{WEB_HOST}:{WEB_PORT}/?tg_id={user['telegram_id']}"
+        webapp_url = f"https://market-bot-production-f121.up.railway.app/?tg_id={user['telegram_id']}"
         
         markup = tb_types.ReplyKeyboardMarkup(resize_keyboard=True, row_width=2)
         
@@ -6376,7 +6376,7 @@ Last Login: {user['last_login'] or 'Never'}
         markup.add(btn_rewards)
         
         if UserManager.is_admin(user['id']) or UserManager.is_developer(user['id']):
-            admin_url = f"http://{WEB_HOST}:{WEB_PORT}/?tg_id={user['telegram_id']}&admin=1"
+            admin_url = f"https://market-bot-production-f121.up.railway.app/?tg_id={user['telegram_id']}&admin=1"
             btn_admin = tb_types.KeyboardButton("Admin Panel", web_app=tb_types.WebAppInfo(url=admin_url))
             markup.add(btn_admin)
         

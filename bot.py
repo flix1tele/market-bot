@@ -40,7 +40,7 @@ from werkzeug.middleware.proxy_fix import ProxyFix
 # ============================================================
 # CONFIGURATION SETTINGS - MODIFY THESE BEFORE RUNNING
 # ============================================================
-TOKEN = "8042226470:AAFMsgQdrX2SCl5JcbUtrkMGEzwwVRiAStE"  # Replace with your actual bot token
+TOKEN = "8818662356:AAHUyIPY37Kjet77RGIPzvLv4V1IEVHjxUM"  # Replace with your actual bot token
 OWNER_ID = 8024838167  # Replace with your Telegram user ID
 ADMIN_GROUP_ID = -1003289913901  # Replace with your admin group ID
 SUPPORT_GROUP_ID = -1003289913901  # Replace with support group ID
